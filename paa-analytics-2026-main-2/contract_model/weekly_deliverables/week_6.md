@@ -1,0 +1,3 @@
+# Week 6 - July 1-7
+
+This week, we'll wrap up ```Stage 2``` of the project. Since we've already developed the functionality to type in a player's name and see his college stats, it's now time to build the ability to see that same player's projections in terms of Second Contract % and Projected APY. This feature absolutely needs to be completed by our next meeting (i.e. by July 7), so please start work on it early!
