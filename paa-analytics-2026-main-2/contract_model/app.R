@@ -1,12 +1,11 @@
 library(shiny)
 library(shinyjs)
 library(tidyverse)
-library(jsonlite)
 
-source("predict_earnings.R")
+source("predict_earnings.r")
 
 all_players <-
-  cfbd_stats_season_player(year = 2025) %>%
+  college_stats %>%
   mutate(player = stringr::str_to_title(clean_name(player))) %>%
   distinct(player) %>%
   arrange(player) %>%
